@@ -9,13 +9,13 @@ This project was developed following the MVC pattern. This pattern separates the
 It makes maintenance and evolutions easier because modifications in one of the categories doesn't affect the others, reducing greatly side effects.
 
 ## Pages
-# Displayed pages
+### Displayed pages
 - Connexion.cshtml
 - Deconnexion.cshtml
 - Index.cshtml
 - Map.cshtml
 
-# Template pages
+### Template pages
 - _Layout.cshtml
 - _ViewStart.cshtml
 
