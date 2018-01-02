@@ -4,8 +4,12 @@
 Date of version : December 22th, 2017
 
 List of Actions :
-- 
+- Initialization
+- Restructuration
+- Renaming
+- Mask Index and Disconnect options in the top ribbon
 
 ## Version 0.6
+
 
 ## Version 0.7
