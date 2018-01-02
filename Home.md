@@ -21,5 +21,4 @@ It makes maintenance and evolutions easier because modifications in one of the c
 
 ## Version
 Current version of the application: 0.7
-
-[See evolutions of each version here](https://github.com/jgoasdoue/MapConnect/wiki/Versions)
+For more informations: [See evolutions of each version](https://github.com/jgoasdoue/MapConnect/wiki/Versions)
