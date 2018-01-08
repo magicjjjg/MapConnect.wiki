@@ -28,4 +28,5 @@ List of Actions :
 - Adding of external sources and tools
 - Modification of the webpages
 - Adding of new map functionalities
-- Project changes
+- Project change
+- Adding of a Virtual machine (without OS, remaining: add a server OS)
