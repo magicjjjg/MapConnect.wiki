@@ -30,3 +30,18 @@ List of Actions :
 - Adding of new map functionalities
 - Project change
 - Adding of a Virtual machine (without OS, remaining: add a server OS)
+
+## Version 0.8
+Date of version : January 12th, 2018
+
+List of Actions :
+- Comments added
+- Page contents added or modified
+- Style update
+- Code refactoring and cleaning
+- Adding of comments
+- Ignored files list updated
+- Integration of ESRI library
+- Project renamed
+- Adding of icons
+- Changes on JavaScript events
