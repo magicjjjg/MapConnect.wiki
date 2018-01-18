@@ -1,12 +1,14 @@
 # Map Connect Project
 This project is developed in C#, CSHTML and JavaScript, with some CSS Stylesheets.
-Used libraries are ASP.Net MVC, Leaflet, BootStrap and JQuery (native and UI)
+Used libraries are ASP.Net MVC, Leaflet, ESRI (for the geocoder part), BootStrap and JQuery (native and UI)
 
 
 ## MVC Project
 This project was developed following the MVC pattern. This pattern separates the source files between the views, the models and the controllers.
 
 It makes maintenance and evolutions easier because modifications in one of the categories doesn't affect the others, reducing greatly side effects.
+
+However, at the moment, the project is mainly centered on the View part of the pattern, and there's really few Model classes. So the project can be highly enhanced by future developments.
 
 ## Pages
 ### Displayed pages
