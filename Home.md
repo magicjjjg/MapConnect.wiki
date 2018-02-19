@@ -21,7 +21,10 @@ However, at the moment, the project is mainly centered on the View part of the p
 - _Layout.cshtml
 - _ViewStart.cshtml
 
+### Maintenance pages
+- Index.cshtml
+
 ## Version
-Current version of the application: 0.7
+Current version of the application: 1.0
 
 For more informations: [See evolutions of each version](https://github.com/jgoasdoue/MapConnect/wiki/Versions)
