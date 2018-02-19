@@ -45,3 +45,16 @@ List of Actions :
 - Project renamed
 - Adding of icons
 - Changes on JavaScript events
+
+## Version 1.0
+Date of Version : February 1st, 2018
+
+List of Actions:
+- Adding HTTPS connection
+- Changes in news (news moved in database, previous news lost...)
+- Change of assembly settings
+- Update of ignored files
+- Adding of maintenance system
+- Code cleaning
+- Modification of page contents and mecanisms
+- Adding of comments
