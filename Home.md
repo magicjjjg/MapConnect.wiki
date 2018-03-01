@@ -18,7 +18,7 @@ However, at the moment, the project is mainly centered on the View part of the p
 - [Map](https://github.com/jgoasdoue/MapConnect/wiki/Map)
 
 ### Template pages
-- [_Layout](https://github.com/jgoasdoue/MapConnect/wiki/_Layout)
+- [_Layout](https://github.com/jgoasdoue/MapConnect/wiki/Layout)
 - [_ViewStart](https://github.com/jgoasdoue/MapConnect/wiki/ViewStart)
 
 ### Maintenance pages
