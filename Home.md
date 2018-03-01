@@ -14,7 +14,7 @@ However, at the moment, the project is mainly centered on the View part of the p
 ### Displayed pages
 - [Connexion](https://github.com/jgoasdoue/MapConnect/wiki/Connexion)
 - [Deconnexion](https://github.com/jgoasdoue/MapConnect/wiki/Deconnexion)
-- [Index](https://github.com/jgoasdoue/MapConnect/wiki/Index_Site)
+- [Index](https://github.com/jgoasdoue/MapConnect/wiki/SiteIndex)
 - [Map](https://github.com/jgoasdoue/MapConnect/wiki/Map)
 
 ### Template pages
