@@ -22,7 +22,7 @@ However, at the moment, the project is mainly centered on the View part of the p
 - [_ViewStart](https://github.com/jgoasdoue/MapConnect/wiki/_ViewStart)
 
 ### Maintenance pages
-- [Index](https://github.com/jgoasdoue/MapConnect/wiki/Index_Maintenance)
+- [Index](https://github.com/jgoasdoue/MapConnect/wiki/MaintenanceIndex)
 
 ## Version
 Current version of the application: 1.0
