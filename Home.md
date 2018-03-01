@@ -12,17 +12,17 @@ However, at the moment, the project is mainly centered on the View part of the p
 
 ## Pages
 ### Displayed pages
-- Connexion.cshtml
-- Deconnexion.cshtml
-- Index.cshtml
-- Map.cshtml
+- [Connexion](https://github.com/jgoasdoue/MapConnect/wiki/Connexion)
+- [Deconnexion](https://github.com/jgoasdoue/MapConnect/wiki/Deconnexion)
+- [Index](https://github.com/jgoasdoue/MapConnect/wiki/Index_Site)
+- [Map](https://github.com/jgoasdoue/MapConnect/wiki/Map)
 
 ### Template pages
-- _Layout.cshtml
-- _ViewStart.cshtml
+- [_Layout](https://github.com/jgoasdoue/MapConnect/wiki/_Layout)
+- [_ViewStart](https://github.com/jgoasdoue/MapConnect/wiki/_ViewStart)
 
 ### Maintenance pages
-- Index.cshtml
+- [Index](https://github.com/jgoasdoue/MapConnect/wiki/Index_Maintenance)
 
 ## Version
 Current version of the application: 1.0
